@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お問い合わせ｜和ホーム</title>
+<meta name="description" content="和ホームへのお問い合わせ・無料相談・資料請求はこちら。お電話またはフォームよりお気軽にご連絡ください。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- トップバー -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <p class="topbar__tag">○○県の注文住宅・リフォーム｜地域密着30年の家づくり</p>
+    <div class="topbar__right">
+      <span class="topbar__hours">受付 9:00–18:00 ／ 水曜定休</span>
+      <a class="topbar__tel" href="tel:0120000000">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92z"/></svg>
+        0120-000-000
+      </a>
+    </div>
+  </div>
+</div>
+<div class="nav-overlay"></div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo"><span class="logo__mark">和</span><span class="logo__text"><span class="logo__name">和ホーム</span><span class="logo__sub">NAGOMI HOME</span></span></a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <ul class="gnav__list">
+        <li><a class="gnav__link" href="index.html">ホーム</a></li>
+        <li><a class="gnav__link" href="about.html">会社概要</a></li>
+        <li><a class="gnav__link" href="business.html">事業内容</a></li>
+        <li><a class="gnav__link" href="works.html">施工事例</a></li>
+        <li><a class="gnav__link" href="flow.html">家づくりの流れ</a></li>
+        <li><a class="gnav__link" href="voice.html">お客様の声</a></li>
+        <li><a class="gnav__link" href="recruit.html">採用情報</a></li>
+      </ul>
+      <div class="gnav__cta"><a href="contact.html" class="btn btn--primary" aria-current="page">お問い合わせ</a></div>
+    </nav>
+    <a href="contact.html" class="btn btn--primary header__contact">無料相談はこちら</a>
+    <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container"><h1 class="page-hero__ja">お問い合わせ<span class="page-hero__en">CONTACT</span></h1></div>
+</section>
+<nav class="breadcrumb" aria-label="パンくず"><div class="container"><ol><li><a href="index.html">ホーム</a></li><li>お問い合わせ</li></ol></div></nav>
+
+<section class="section">
+  <div class="container">
+    <p class="lead" style="text-align:center; max-width:760px; margin:0 auto 48px;">
+      家づくり・リフォーム・土地のご相談、資料請求など、お気軽にお問い合わせください。
+      ご相談・お見積りは無料です。しつこい営業は一切いたしません。
+    </p>
+
+    <div class="contact-grid">
+      <!-- フォーム -->
+      <form class="form" action="#" method="post" novalidate>
+        <div class="form__row">
+          <label class="form__label" for="type">お問い合わせ種別<span class="req">必須</span></label>
+          <select id="type" name="type" required>
+            <option value="">選択してください</option>
+            <option>新築・注文住宅について</option>
+            <option>リフォームについて</option>
+            <option>土地・不動産について</option>
+            <option>資料請求</option>
+            <option>採用について</option>
+            <option>その他</option>
+          </select>
+        </div>
+        <div class="form__row">
+          <label class="form__label" for="name">お名前<span class="req">必須</span></label>
+          <input type="text" id="name" name="name" placeholder="例：和田 太郎" required>
+        </div>
+        <div class="form__row">
+          <label class="form__label" for="furigana">ふりがな<span class="any">任意</span></label>
+          <input type="text" id="furigana" name="furigana" placeholder="例：わだ たろう">
+        </div>
+        <div class="form__row">
+          <label class="form__label" for="tel">電話番号<span class="req">必須</span></label>
+          <input type="tel" id="tel" name="tel" placeholder="例：090-0000-0000" required>
+        </div>
+        <div class="form__row">
+          <label class="form__label" for="email">メールアドレス<span class="any">任意</span></label>
+          <input type="email" id="email" name="email" placeholder="例：sample@example.com">
+        </div>
+        <div class="form__row">
+          <label class="form__label" for="message">お問い合わせ内容<span class="req">必須</span></label>
+          <textarea id="message" name="message" placeholder="ご相談内容やご希望をご記入ください。" required></textarea>
+        </div>
+        <p class="form__note">※ こちらはプロトタイプです。送信機能は実装されていません（本番では送信処理を組み込みます）。</p>
+        <div style="text-align:center; margin-top:24px;">
+          <button type="submit" class="btn btn--primary btn--lg">この内容で送信する</button>
+        </div>
+      </form>
+
+      <!-- サイド -->
+      <aside class="contact-side">
+        <h2 style="font-size:1.3rem; color:var(--green-dark); margin-bottom:16px;">お電話でのお問い合わせ</h2>
+        <p>お急ぎの方は、お電話でもお気軽にどうぞ。</p>
+        <p class="contact-side__tel"><a href="tel:0120000000" style="color:inherit;">0120-000-000</a></p>
+        <p>受付時間：9:00〜18:00<br>定休日：水曜日</p>
+        <hr style="border:none; border-top:1px solid var(--beige-dark); margin:28px 0;">
+        <h2 style="font-size:1.3rem; color:var(--green-dark); margin-bottom:16px;">所在地</h2>
+        <p class="footer__info" style="color:var(--text);">
+          〒000-0000<br>
+          ○○県○○市○○町1-2-3<br>
+          ○○駅より車で5分・駐車場完備
+        </p>
+        <div style="background:#fff; border:2px dashed var(--beige-dark); border-radius:var(--radius); aspect-ratio:4/3; display:grid; place-items:center; color:var(--text-soft); margin-top:16px;">
+          ［ 地図エリア（埋め込み予定） ］
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand"><a href="index.html" class="logo"><span class="logo__mark">和</span><span class="logo__text"><span class="logo__name">和ホーム</span><span class="logo__sub">NAGOMI HOME</span></span></a><p class="footer__desc">地域に根ざした家づくりで、ご家族の「ずっと安心」を支える工務店です。</p></div>
+      <div class="footer__col"><h3>メニュー</h3><a href="about.html">会社概要</a><br><a href="business.html">事業内容</a><br><a href="works.html">施工事例</a><br><a href="flow.html">家づくりの流れ</a><br><a href="voice.html">お客様の声</a><br><a href="recruit.html">採用情報</a></div>
+      <div class="footer__col"><h3>お問い合わせ</h3><p class="footer__info">〒000-0000<br>○○県○○市○○町1-2-3<br>TEL：0120-000-000<br>受付：9:00〜18:00（水曜定休）</p><a href="contact.html" class="btn btn--primary" style="margin-top:12px;">お問い合わせフォーム</a></div>
+    </div>
+    <p class="footer__bottom">&copy; 2026 和ホーム（NAGOMI HOME）. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
